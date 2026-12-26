@@ -13,19 +13,9 @@
 
 Akış şemasında oval başlangıç ve bitişi, paralelkenar giriş ve çıkışı, eşkenar dörtgen kararı gösterir.
 
-~~~mermaid
-flowchart TD
-    A([Başla]) --> B[/Sıcaklığı oku/]
-    B --> C{Sıcaklık 190'dan küçük mü?}
-    C -- Evet --> D[/Isıtılıyor, bekleyiniz./]
-    C -- Hayır --> E{Sıcaklık 220 veya altında mı?}
-    E -- Evet --> F[/Baskı başlatıldı./]
-    E -- Hayır --> G[/Aşırı ısınma! Yazıcı durduruldu./]
-    D --> H[/Kontrol tamamlandı./]
-    F --> H
-    G --> H
-    H --> I([Bitir])
-~~~
+![2. soru akış şeması](sema/soru_02_3b_yazici.svg)
+
+[flowtexa’da açmak için](https://flowtexa.netlify.app/) dosyayı indirip sitedeki aç düğmesine basabilirsin
 
 Kontrol tamamlandı. mesajı her sıcaklıkta yazılır. Son print satırı girintisizdir ve if–elif–else zincirinden sonra çalışır. [Python](sorular/soru_02.py)
 
