@@ -2,14 +2,12 @@
 
 ## 1. Kütüphane iade takibi
 
-| Gün | Ekran çıktısı |
-| --- | --- |
-| 15 | Teşekkürler, zamanında iade ettiniz. |
-| 16 | 2 gün boyunca yeni kitap alamazsınız. |
-| 30 | 30 gün boyunca yeni kitap alamazsınız. |
-| 31 | Kütüphane sorumlusu ile görüşünüz. |
+- 15 gün → Teşekkürler, zamanında iade ettiniz.
+- 16 gün → 2 gün boyunca yeni kitap alamazsınız.
+- 30 gün → 30 gün boyunca yeni kitap alamazsınız.
+- 31 gün → Kütüphane sorumlusu ile görüşünüz.
 
-10 için ilk if koşulu doğrudur. Python bu dalı çalıştırır ve aynı zincirdeki elif ile else dallarını atlar. Bu yüzden elif koşuluna ayrıca gun > 15 yazmak gerekmez. [Python](sorular/soru_01.py)
+10 için ilk if koşulu doğrudur. Python bu dalı çalıştırır, aynı zincirdeki elif ile else dallarını atlar. Bu yüzden elif koşuluna ayrıca gun > 15 yazmak gerekmez. [Python](sorular/soru_01.py)
 
 ## 2. 3B yazıcı sıcaklık kontrolü
 
@@ -35,7 +33,7 @@ Kontrol tamamlandı. mesajı her sıcaklıkta yazılır. Son print satırı giri
 
 a) Boşluklar sırasıyla **or, elif, ==, else:** biçimindedir. Dördüncü boşluğa iki noktayla birlikte else: gelir. [Python](sorular/soru_03.py)
 
-b) and yazılırsa yaşın aynı anda 6'dan küçük ve 65 veya üzerinde olması gerekir. Bu mümkün değildir. Örneğin 5 yaşında ve kartı olmayan yolcu ücretsiz binmelidir. Hatalı koşulla 20 TL hesaplanır. 65 ve üzerindeki yolcular da ücretsiz koşulunu sağlayamaz. Kartları varsa 9 TL, yoksa 20 TL çıkar.
+b) Buraya and yazılırsa yaşın aynı anda 6'dan küçük ve 65 veya üzerinde olması gerekir. Bu mümkün değildir. Örneğin 5 yaşında ve kartı olmayan yolcu ücretsiz binmelidir. Hatalı koşulla 20 TL hesaplanır. 65 ve üzerindeki yolcular da ücretsiz koşulunu sağlayamaz. Kartları varsa 9 TL, yoksa 20 TL çıkar.
 
 ## 4. Dönem sonu belgeleri
 
@@ -59,22 +57,18 @@ b) 28 için **Sıcaklık ideal.** yazılır. [Düzeltilmiş Python](sorular/soru
 
 ## 6. Teknoloji fuarı gezisi
 
-| Öğrenci | Sonuç | Gerekçe |
-| --- | --- | --- |
-| Elif | True | Veli izni var, kulüp üyesi. |
-| Mert | False | Veli izni yok. |
-| Zeynep | True | Veli izni var, ortalaması 70. |
-| Can | False | İzni var, ortalaması 70'in altında ve üye değil. |
+- Elif: True, veli izni var ve kulüp üyesi
+- Mert: False, ortalaması yüksek ama veli izni yok
+- Zeynep: True, veli izni var ve ortalaması 70
+- Can: False, ortalaması 70'in altında ve kulüp üyesi değil
 
 Parantezler kaldırılınca and, or işleminden önce değerlendirilir. İfade (veli_izni == "E" and ortalama >= 70) or kulup_uyesi == "E" olur. Mert'in kulüp üyeliği True olduğundan sonucu False yerine True olur. [Python](sorular/soru_06.py)
 
 ## 7. Kıyafet önerisi
 
-| Sıcaklık | Program A çıktıları | Program B çıktısı |
-| --- | --- | --- |
-| 32 | Bol su için. / Tişört yeterli. / Ceket alın. | Bol su için. |
-| 22 | Tişört yeterli. / Ceket alın. | Tişört yeterli. |
-| 5 | Mont giyin. | Mont giyin. |
+- 32 girilirse A programı “Bol su için.”, “Tişört yeterli.” ve “Ceket alın.” yazar. B programı sadece “Bol su için.” yazar
+- 22 girilirse A programı “Tişört yeterli.” ve “Ceket alın.” yazar. B programı sadece “Tişört yeterli.” yazar
+- 5 girilirse iki program da “Mont giyin.” yazar
 
 B programı yalnız bir öneri verir. A programında ayrı if koşulları sırayla kontrol edilir. else yalnız son if ile ilişkilidir. B programında ilk doğru dal çalışır ve diğer dallar atlanır. [B programı](sorular/soru_07.py)
 
@@ -88,10 +82,8 @@ c) 900 TL, 300 kWh'nin tamamının 3 TL ile çarpılması sonucu çıkar. İlk 2
 
 ## 9. Burs başvuruları
 
-| Ortalama / ceza / gün | Programın çıktısı | Doğru sonuç |
-| --- | --- | --- |
-| 75 / E / 0 | Yarım burs | Burs verilemez. |
-| 90 / H / 0 | Yarım burs | Tam burs |
+- 75 / E / 0 girilince program yarım burs verir ama disiplin cezası olduğu için burs verilmemeli
+- 90 / H / 0 girilince program yarım burs verir ama tam burs verilmeli
 
 a) İlk örnekte ceza tek başına bursu engeller. Hatalı and koşulu iki engelin birlikte bulunmasını ister. İkinci örnekte 70 kontrolü 85 kontrolünden önce gelir.
 
@@ -121,12 +113,10 @@ a) [Python programı](sorular/soru_11.py) önce ayın geçerliliğini kontrol ed
 
 b) Sonuçlar sırasıyla
 
-| Ay / yıl | Çıktı |
-| --- | --- |
-| 2 / 2024 | 29 gün |
-| 2 / 1900 | 28 gün |
-| 2 / 2000 | 29 gün |
-| 13 / 2026 | Geçersiz ay |
+- 2 / 2024 → 29 gün
+- 2 / 1900 → 28 gün
+- 2 / 2000 → 29 gün
+- 13 / 2026 → Geçersiz ay
 
 c) Yalnız 4'e bölünme kontrol edilirse 1900 yanlışlıkla artık yıl sayılır. 1900, 100'e bölünür ve 400'e bölünmez.
 
@@ -134,11 +124,9 @@ c) Yalnız 4'e bölünme kontrol edilirse 1900 yanlışlıkla artık yıl sayıl
 
 a) [Python programı](sorular/soru_12.py) için ücret adımları
 
-| Girdi (kg / km / hızlı) | Ücretin değişimi | Çıktı |
-| --- | --- | --- |
-| 3 / 80 / E | 40 → 65 | Kargo ücreti: 65 TL |
-| 10 / 300 / H | 40 → 80 → 110 | Kargo ücreti: 110 TL |
-| 25 / 600 / E | 40 → 200 → 250 → 500 | Kargo ücreti: 500 TL |
+- 3 kg / 80 km / E → 40 → 65, çıktı 65 TL
+- 10 kg / 300 km / H → 40 → 80 → 110, çıktı 110 TL
+- 25 kg / 600 km / E → 40 → 200 → 250 → 500, çıktı 500 TL
 
 İlk örnekte 25 TL hızlı teslimat eklenir. İkinci örnekte 5 × 8 ve 30 TL eklenir. Üçüncü örnekte 20 × 8 ve 50 TL eklenir, sonra ücret iki katına çıkar. Mesafe 500'ü aştığı için hızlı teslimat ücreti eklenmez.
 
