@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 0 730 530" role="img">
+<defs><marker id="ok" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="300,58 300,90" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<polyline points="300,140 300,170" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<polyline points="300,220 300,246" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<polyline points="300,334 300,395" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<text x="325" y="370" font-size="14" fill="#334155" text-anchor="middle">Evet</text>
+<polyline points="410,290 550,290 550,375" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<text x="480" y="282" font-size="14" fill="#334155" text-anchor="middle">Hayır</text>
+<polyline points="190,420 70,420 70,290 190,290" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<polyline points="550,425 550,467" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<g stroke="#334155" stroke-width="2"><rect x="235" y="12" width="130" height="46" rx="23" fill="#fde68a"/></g>
+<text x="300" y="40.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">BAŞLA</text>
+<g stroke="#334155" stroke-width="2"><polygon points="195,90 415,90 395,140 175,140" fill="#d1fae5"/></g>
+<text x="300" y="120.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">n değerini oku</text>
+<g stroke="#334155" stroke-width="2"><rect x="190" y="170" width="220" height="50" rx="5" fill="#e0f2fe"/></g>
+<text x="300" y="200.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">toplam = 0, sayaç = 1</text>
+<g stroke="#334155" stroke-width="2"><polygon points="300,246 410,290 300,334 190,290" fill="#e0e7ff"/></g>
+<text x="300" y="295.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">sayaç &lt;= n?</text>
+<g stroke="#334155" stroke-width="2"><rect x="190" y="395" width="220" height="50" rx="5" fill="#e0f2fe"/></g>
+<text x="300" y="417.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">toplam = toplam + sayaç</text>
+<text x="300" y="433.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">sayaç = sayaç + 1</text>
+<g stroke="#334155" stroke-width="2"><polygon points="445,375 665,375 645,425 425,425" fill="#d1fae5"/></g>
+<text x="550" y="405.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">Toplamı yaz</text>
+<g stroke="#334155" stroke-width="2"><rect x="485" y="467" width="130" height="46" rx="23" fill="#fde68a"/></g>
+<text x="550" y="495.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">DUR</text>
+</svg>

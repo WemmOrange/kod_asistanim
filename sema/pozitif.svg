@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 0 780 580" role="img">
+<defs><marker id="ok" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="300,58 300,90" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<polyline points="300,140 300,166" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<polyline points="190,210 115,210 115,295" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<text x="150" y="202" font-size="14" fill="#334155" text-anchor="middle">Evet</text>
+<polyline points="300,254 300,270 430,270 430,276" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<text x="360" y="263" font-size="14" fill="#334155" text-anchor="middle">Hayır</text>
+<polyline points="320,320 340,320 340,415" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<text x="326" y="375" font-size="14" fill="#334155" text-anchor="middle">Evet</text>
+<polyline points="540,320 610,320 610,415" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<text x="582" y="312" font-size="14" fill="#334155" text-anchor="middle">Hayır</text>
+<polyline points="115,345 115,540 275,540" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<polyline points="340,465 340,517" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<polyline points="610,465 610,540 405,540" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+<g stroke="#334155" stroke-width="2"><rect x="235" y="12" width="130" height="46" rx="23" fill="#fde68a"/></g>
+<text x="300" y="40.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">BAŞLA</text>
+<g stroke="#334155" stroke-width="2"><polygon points="195,90 415,90 395,140 175,140" fill="#d1fae5"/></g>
+<text x="300" y="120.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">Sayıyı oku</text>
+<g stroke="#334155" stroke-width="2"><polygon points="300,166 410,210 300,254 190,210" fill="#e0e7ff"/></g>
+<text x="300" y="215.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">sayı &gt; 0?</text>
+<g stroke="#334155" stroke-width="2"><polygon points="10,295 230,295 210,345 -10,345" fill="#d1fae5"/></g>
+<text x="115" y="325.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">Pozitif yaz</text>
+<g stroke="#334155" stroke-width="2"><polygon points="430,276 540,320 430,364 320,320" fill="#e0e7ff"/></g>
+<text x="430" y="325.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">sayı &lt; 0?</text>
+<g stroke="#334155" stroke-width="2"><polygon points="235,415 455,415 435,465 215,465" fill="#d1fae5"/></g>
+<text x="340" y="445.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">Negatif yaz</text>
+<g stroke="#334155" stroke-width="2"><polygon points="505,415 725,415 705,465 485,465" fill="#d1fae5"/></g>
+<text x="610" y="445.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">Sıfır yaz</text>
+<g stroke="#334155" stroke-width="2"><rect x="275" y="517" width="130" height="46" rx="23" fill="#fde68a"/></g>
+<text x="340" y="545.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">DUR</text>
+</svg>
