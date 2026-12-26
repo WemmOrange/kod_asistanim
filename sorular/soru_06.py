@@ -1,0 +1,5 @@
+veli_izni = input("Veli izni (E/H): ")
+ortalama = float(input("Ortalama: "))
+kulup_uyesi = input("Kulüp üyesi mi? (E/H): ")
+katilabilir = veli_izni == "E" and (ortalama >= 70 or kulup_uyesi == "E")
+print(katilabilir)

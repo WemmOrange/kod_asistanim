@@ -1,11 +1,16 @@
-# Kod-Asistan
+# Kod Asistanım
 
-9. sınıf Programlama Temelleri dersinde yaptığım Kod-Asistan çalışmaları.
+9. sınıf Programlama Temelleri dersi için koşullu ifadeler soru setinin 13 çözümü.
 
-- [v0.1](v0.1/README.md) — Algoritma ve akış şeması
-- [v0.2](v0.2/) — Python ile temel işlemler
-- [v1.0](v1.0/kod_asistan.py) — Koşullu menü
-- [Öğretmenin gönderdiği PDF](odev/kosullu_ifadeler_soru_seti.pdf)
-- [13 sorunun cevapları](odev/cevaplar.md)
+- [Açıklamalar, tablolar ve akış şeması](cevaplar.md)
+- [Python programları](sorular/)
 
-Python dosyalarını tek tek çalıştırabilirim.
+Her programı Python 3 ile ayrı çalıştırabilirsin. Örneğin:
+
+```
+python sorular/soru_04.py
+```
+
+Kodlarda input, print, int, float, if, elif, else ve mantıksal operatörler kullanıldı. E/H girişlerinde büyük harf kullanılır.
+
+Kaynaklar: Programlama Temelleri 9, Bilişim Teknolojileri, özellikle s. 83–89 ve 103–104. Koşullu İfadeler Soru Seti – 9. Sınıf.
